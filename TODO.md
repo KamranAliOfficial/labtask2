@@ -1,0 +1,10 @@
+- [x] Add logging for better tracking
+- [x] Improve error handling
+- [x] Modularize code into functions
+- [x] Add more ML models (LogisticRegression, SVM, LinearRegression, SVR)
+- [x] Use Pipeline for preprocessing and model
+- [x] Add cross-validation for metrics
+- [x] Improve UI with tabs (kept sidebar)
+- [x] Add data visualization (feature importance)
+- [x] Install dependencies
+- [x] Run the app
